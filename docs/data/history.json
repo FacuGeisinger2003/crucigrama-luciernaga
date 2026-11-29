@@ -1,25 +1,4 @@
 {
-  "2026-10-29": [
-    "ESQUELETO",
-    "CERVANTES",
-    "ATLANTICO",
-    "INVIERNO",
-    "SANTIAGO",
-    "ASUNCION",
-    "MILANESA",
-    "AMAZONAS",
-    "HIMALAYA",
-    "VERANO",
-    "ATENAS",
-    "RELOJ",
-    "TANGO",
-    "CHINA",
-    "ZORRO",
-    "BARCO",
-    "ABEJA",
-    "LUNA",
-    "SOL"
-  ],
   "2026-10-30": [
     "OLIMPIADAS",
     "TORTAFRITA",
@@ -646,5 +625,26 @@
     "ABEJA",
     "MOMIA",
     "ALPES"
+  ],
+  "2026-11-29": [
+    "OLIMPIADAS",
+    "TORTAFRITA",
+    "PIRAMIDES",
+    "MILANESA",
+    "ASUNCION",
+    "EMPANADA",
+    "CEREBRO",
+    "CORAZON",
+    "HELADO",
+    "ARROZ",
+    "CHINA",
+    "NANDU",
+    "PUMA",
+    "AGUA",
+    "TREN",
+    "LUNA",
+    "MATE",
+    "ROCK",
+    "DELFIN"
   ]
 }
