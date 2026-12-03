@@ -1,24 +1,4 @@
 {
-  "2026-11-02": [
-    "FOTOSINTESIS",
-    "ARTIGAS",
-    "ARQUERO",
-    "OXIGENO",
-    "PENAROL",
-    "BASQUET",
-    "MOCHILA",
-    "MARATON",
-    "CONEJO",
-    "ESPEJO",
-    "RAMBLA",
-    "QUESO",
-    "MURGA",
-    "PANDA",
-    "KOALA",
-    "TACO",
-    "CAFE",
-    "VOLEY"
-  ],
   "2026-11-03": [
     "MARDELPLATA",
     "CONTINENTE",
@@ -625,5 +605,26 @@
     "TANGO",
     "QUESO",
     "PERU"
+  ],
+  "2026-12-03": [
+    "DULCEDELECHE",
+    "DINOSAURIO",
+    "ATLANTICO",
+    "BARILOCHE",
+    "INVIERNO",
+    "HORMIGA",
+    "FRANCIA",
+    "MEDALLA",
+    "ECUADOR",
+    "GALLINA",
+    "OCEANO",
+    "RAMBLA",
+    "CARIBE",
+    "CONEJO",
+    "ROBOT",
+    "FUEGO",
+    "ZORRO",
+    "CAFE",
+    "KOALA"
   ]
 }
