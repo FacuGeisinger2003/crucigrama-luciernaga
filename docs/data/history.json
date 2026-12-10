@@ -1,25 +1,4 @@
 {
-  "2026-11-08": [
-    "SHAKESPEARE",
-    "BUENOSAIRES",
-    "CENTENARIO",
-    "MURCIELAGO",
-    "CARNAVAL",
-    "MARADONA",
-    "CANGURO",
-    "CHIVITO",
-    "CARACAS",
-    "EVEREST",
-    "CERVEZA",
-    "JAGUAR",
-    "PAELLA",
-    "CARIBE",
-    "SANGRE",
-    "PAMPA",
-    "NANDU",
-    "MIEL",
-    "ISLA"
-  ],
   "2026-11-09": [
     "NATACION",
     "NACIONAL",
@@ -626,5 +605,26 @@
     "TENIS",
     "URANO",
     "PANDA"
+  ],
+  "2026-12-09": [
+    "PUNTADELESTE",
+    "SHAKESPEARE",
+    "PRIMAVERA",
+    "SERPIENTE",
+    "MARADONA",
+    "CUCHILLO",
+    "LONDRES",
+    "CUCHARA",
+    "CANGURO",
+    "CAMPEON",
+    "PUERTA",
+    "EGIPTO",
+    "OTONO",
+    "RUSIA",
+    "MESSI",
+    "VOLEY",
+    "RANA",
+    "LEON",
+    "TACO"
   ]
 }
