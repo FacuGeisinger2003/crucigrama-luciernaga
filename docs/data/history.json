@@ -1,25 +1,4 @@
 {
-  "2026-11-11": [
-    "INDEPENDENCIA",
-    "CHIMICHURRI",
-    "HIDROGENO",
-    "ACONCAGUA",
-    "CHOCOLATE",
-    "PRIMAVERA",
-    "ALEMANIA",
-    "ORQUESTA",
-    "ARBITRO",
-    "EUROPA",
-    "MEXICO",
-    "MADRID",
-    "PULMON",
-    "HIGADO",
-    "DELFIN",
-    "GAUCHO",
-    "QUITO",
-    "MATE",
-    "ASIA"
-  ],
   "2026-11-12": [
     "CHIMICHURRI",
     "DINOSAURIO",
@@ -607,5 +586,26 @@
     "VINO",
     "JAZZ",
     "PATO"
+  ],
+  "2026-12-12": [
+    "PENINSULA",
+    "BICICLETA",
+    "TERREMOTO",
+    "CLEOPATRA",
+    "ARCOIRIS",
+    "OBELISCO",
+    "NATACION",
+    "CHIVITO",
+    "TENEDOR",
+    "EUROPA",
+    "VOLCAN",
+    "ASADO",
+    "CHILE",
+    "MIEL",
+    "MONO",
+    "BOLIVIA",
+    "BANDERA",
+    "LIMA",
+    "ISLA"
   ]
 }
