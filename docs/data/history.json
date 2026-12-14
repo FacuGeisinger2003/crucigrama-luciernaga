@@ -1,25 +1,4 @@
 {
-  "2026-11-12": [
-    "CHIMICHURRI",
-    "DINOSAURIO",
-    "HIMALAYA",
-    "EMPANADA",
-    "VIKINGOS",
-    "BATERIA",
-    "VENTANA",
-    "CEREBRO",
-    "MUSCULO",
-    "MADRID",
-    "BRASIL",
-    "DELFIN",
-    "CARIBE",
-    "BOGOTA",
-    "BOXEO",
-    "SUSHI",
-    "MATE",
-    "VACA",
-    "ROCK"
-  ],
   "2026-11-13": [
     "MONTEVIDEO",
     "MARACANAZO",
@@ -607,5 +586,26 @@
     "BANDERA",
     "LIMA",
     "ISLA"
+  ],
+  "2026-12-13": [
+    "CENTENARIO",
+    "CALENDARIO",
+    "SANMARTIN",
+    "ACONCAGUA",
+    "CICLISMO",
+    "HIMALAYA",
+    "MUSCULO",
+    "ITALIA",
+    "SAHARA",
+    "MADRID",
+    "ESPANA",
+    "SELVA",
+    "MOMIA",
+    "RUGBY",
+    "ABEJA",
+    "MURGA",
+    "ROMA",
+    "ASIA",
+    "CUBA"
   ]
 }
