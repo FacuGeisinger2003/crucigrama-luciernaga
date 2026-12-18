@@ -1,25 +1,4 @@
 {
-  "2026-11-17": [
-    "MEDITERRANEO",
-    "ARCHIPIELAGO",
-    "BARILOCHE",
-    "GUATEMALA",
-    "CICLISMO",
-    "SATURNO",
-    "ECUADOR",
-    "OXIGENO",
-    "ARQUERO",
-    "BALLENA",
-    "PENAROL",
-    "MARATON",
-    "AFRICA",
-    "CANADA",
-    "HABANA",
-    "PASTA",
-    "QUESO",
-    "ROBOT",
-    "CAFE"
-  ],
   "2026-11-18": [
     "CERVANTES",
     "BICICLETA",
@@ -586,5 +565,24 @@
     "PARIS",
     "AGUA",
     "TERO"
+  ],
+  "2026-12-18": [
+    "MURCIELAGO",
+    "BARILOCHE",
+    "HIDROGENO",
+    "EINSTEIN",
+    "ALEMANIA",
+    "CHORIPAN",
+    "FRANCIA",
+    "MOCHILA",
+    "HABANA",
+    "HELADO",
+    "RAMBLA",
+    "CONEJO",
+    "DELFIN",
+    "ZORRO",
+    "CAFE",
+    "MATE",
+    "PERU"
   ]
 }
