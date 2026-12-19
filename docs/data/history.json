@@ -1,25 +1,4 @@
 {
-  "2026-11-18": [
-    "CERVANTES",
-    "BICICLETA",
-    "ALFAJOR",
-    "HORMIGA",
-    "BASQUET",
-    "COLONIA",
-    "MEDALLA",
-    "FRANCIA",
-    "GALLINA",
-    "CANCHA",
-    "GARDEL",
-    "RAMBLA",
-    "COLON",
-    "KOALA",
-    "MURGA",
-    "ZORRO",
-    "OVEJA",
-    "LIBRO",
-    "TACO"
-  ],
   "2026-11-19": [
     "CERVANTES",
     "CHOCOLATE",
@@ -584,5 +563,26 @@
     "CAFE",
     "MATE",
     "PERU"
+  ],
+  "2026-12-19": [
+    "MONTEVIDEO",
+    "DINOSAURIO",
+    "TORTAFRITA",
+    "PARAGUAY",
+    "DESIERTO",
+    "COLOMBIA",
+    "COLONIA",
+    "MEDALLA",
+    "SATURNO",
+    "GALLINA",
+    "ALFAJOR",
+    "MARATON",
+    "OCEANO",
+    "CARIBE",
+    "PASTA",
+    "KOALA",
+    "CEBRA",
+    "SUSHI",
+    "MAPA"
   ]
 }
