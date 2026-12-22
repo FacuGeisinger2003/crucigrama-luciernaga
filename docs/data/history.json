@@ -1,25 +1,4 @@
 {
-  "2026-11-21": [
-    "PUNTADELESTE",
-    "MARDELPLATA",
-    "CONTINENTE",
-    "COCODRILO",
-    "ANTARTIDA",
-    "AUSTRALIA",
-    "ESTRELLA",
-    "OBELISCO",
-    "BOMBILLA",
-    "BOLIVIA",
-    "PLANETA",
-    "CARBONO",
-    "OCEANIA",
-    "CUMBIA",
-    "GRECIA",
-    "PUERTA",
-    "HIMNO",
-    "PANDA",
-    "ROMA"
-  ],
   "2026-11-22": [
     "HAMBURGUESA",
     "VENEZUELA",
@@ -584,5 +563,26 @@
     "PLATA",
     "TIGRE",
     "OVEJA"
+  ],
+  "2026-12-22": [
+    "MEDITERRANEO",
+    "HAMBURGUESA",
+    "MARDELPLATA",
+    "CONTINENTE",
+    "CHOCOLATE",
+    "PATAGONIA",
+    "VIKINGOS",
+    "TELEFONO",
+    "URUGUAY",
+    "BRUJULA",
+    "BASQUET",
+    "OXIGENO",
+    "TIBURON",
+    "CANADA",
+    "CONDOR",
+    "TIERRA",
+    "TOKIO",
+    "HIMNO",
+    "VACA"
   ]
 }
