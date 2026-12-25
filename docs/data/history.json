@@ -1,25 +1,4 @@
 {
-  "2026-11-24": [
-    "SHAKESPEARE",
-    "CLEOPATRA",
-    "MARADONA",
-    "CAMINITO",
-    "CHIVITO",
-    "EVEREST",
-    "CERVEZA",
-    "CARACAS",
-    "CUCHARA",
-    "CANGURO",
-    "LONDRES",
-    "VOLCAN",
-    "SANGRE",
-    "PAELLA",
-    "MARTE",
-    "RANA",
-    "BUHO",
-    "MIEL",
-    "LEON"
-  ],
   "2026-11-25": [
     "TELEVISION",
     "CENTENARIO",
@@ -584,5 +563,26 @@
     "TACO",
     "ORO",
     "OTONO"
+  ],
+  "2026-12-25": [
+    "CHOCOLATE",
+    "CAMINITO",
+    "MARATON",
+    "OCEANO",
+    "BOGOTA",
+    "CONDOR",
+    "DELFIN",
+    "GARDEL",
+    "ESPEJO",
+    "CONEJO",
+    "ATENAS",
+    "ABEJA",
+    "FUEGO",
+    "MESSI",
+    "CHILE",
+    "QUITO",
+    "ROBOT",
+    "SUSHI",
+    "MAPA"
   ]
 }
