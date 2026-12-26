@@ -1,25 +1,4 @@
 {
-  "2026-11-25": [
-    "TELEVISION",
-    "CENTENARIO",
-    "PENINSULA",
-    "PORTUGAL",
-    "NAPOLEON",
-    "TENEDOR",
-    "ESTADIO",
-    "GALAXIA",
-    "VIENTO",
-    "JAGUAR",
-    "SAHARA",
-    "PIZZA",
-    "MOSCU",
-    "ISLA",
-    "JAZZ",
-    "PATO",
-    "MONO",
-    "CUBA",
-    "URANO"
-  ],
   "2026-11-26": [
     "INDEPENDENCIA",
     "COMPUTADORA",
@@ -584,5 +563,26 @@
     "ROBOT",
     "SUSHI",
     "MAPA"
+  ],
+  "2026-12-26": [
+    "INDEPENDENCIA",
+    "PUNTADELESTE",
+    "GRAVEDAD",
+    "ESTRELLA",
+    "CARNAVAL",
+    "CANGURO",
+    "PLANETA",
+    "GALAXIA",
+    "ARBITRO",
+    "PUERTA",
+    "AFRICA",
+    "HIERRO",
+    "HIGADO",
+    "EGIPTO",
+    "MARTE",
+    "PIZZA",
+    "PATO",
+    "RANA",
+    "BUHO"
   ]
 }
