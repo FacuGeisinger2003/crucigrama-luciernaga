@@ -1,25 +1,4 @@
 {
-  "2026-11-28": [
-    "CHIMICHURRI",
-    "BUENOSAIRES",
-    "MARACANAZO",
-    "MONTEVIDEO",
-    "ESQUELETO",
-    "SANMARTIN",
-    "CARPINCHO",
-    "VIKINGOS",
-    "HIMALAYA",
-    "CANDOMBE",
-    "PARAGUAS",
-    "JUPITER",
-    "IMPERIO",
-    "MUSCULO",
-    "GAUCHO",
-    "MADRID",
-    "ABEJA",
-    "MOMIA",
-    "ALPES"
-  ],
   "2026-11-29": [
     "OLIMPIADAS",
     "TORTAFRITA",
@@ -584,5 +563,24 @@
     "JAZZ",
     "MONO",
     "ROMA"
+  ],
+  "2026-12-29": [
+    "COMPUTADORA",
+    "MURCIELAGO",
+    "EINSTEIN",
+    "MARIPOSA",
+    "NAPOLEON",
+    "OCEANIA",
+    "BOLIVIA",
+    "CERVEZA",
+    "NEPTUNO",
+    "BANDERA",
+    "FRANCIA",
+    "PAELLA",
+    "PANDA",
+    "TIGRE",
+    "INDIA",
+    "VACA",
+    "ROCK"
   ]
 }
