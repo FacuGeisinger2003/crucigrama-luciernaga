@@ -1,25 +1,4 @@
 {
-  "2026-11-29": [
-    "OLIMPIADAS",
-    "TORTAFRITA",
-    "PIRAMIDES",
-    "MILANESA",
-    "ASUNCION",
-    "EMPANADA",
-    "CEREBRO",
-    "CORAZON",
-    "HELADO",
-    "ARROZ",
-    "CHINA",
-    "NANDU",
-    "PUMA",
-    "AGUA",
-    "TREN",
-    "LUNA",
-    "MATE",
-    "ROCK",
-    "DELFIN"
-  ],
   "2026-11-30": [
     "HIDROGENO",
     "PINGUINO",
@@ -582,5 +561,25 @@
     "INDIA",
     "VACA",
     "ROCK"
+  ],
+  "2026-12-30": [
+    "BUENOSAIRES",
+    "PENINSULA",
+    "PIRAMIDES",
+    "PINGUINO",
+    "ESTADIO",
+    "CEREBRO",
+    "PULMON",
+    "ITALIA",
+    "SALSA",
+    "MURGA",
+    "MOMIA",
+    "JAPON",
+    "SELVA",
+    "ARROZ",
+    "MIEL",
+    "TREN",
+    "NILO",
+    "VINO"
   ]
 }
