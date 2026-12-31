@@ -1,25 +1,4 @@
 {
-  "2026-11-30": [
-    "HIDROGENO",
-    "PINGUINO",
-    "SANTIAGO",
-    "NACIONAL",
-    "VENTANA",
-    "BATERIA",
-    "TORTUGA",
-    "CABALLO",
-    "JIRAFA",
-    "BOGOTA",
-    "ESPEJO",
-    "BRASIL",
-    "PIANO",
-    "RELOJ",
-    "NIEVE",
-    "ANDES",
-    "BOXEO",
-    "TERO",
-    "NILO"
-  ],
   "2026-12-02": [
     "MURCIELAGO",
     "GUATEMALA",
@@ -581,5 +560,26 @@
     "TREN",
     "NILO",
     "VINO"
+  ],
+  "2026-12-31": [
+    "CHIMICHURRI",
+    "ACONCAGUA",
+    "PARAGUAS",
+    "EMPANADA",
+    "MILANESA",
+    "CANDOMBE",
+    "ARCOIRIS",
+    "BATERIA",
+    "CABALLO",
+    "VIENTO",
+    "GAUCHO",
+    "ESPANA",
+    "ANDES",
+    "NANDU",
+    "NIEVE",
+    "PUMA",
+    "LUNA",
+    "JUPITER",
+    "RELOJ"
   ]
 }
